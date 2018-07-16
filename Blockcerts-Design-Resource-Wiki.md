@@ -3,43 +3,42 @@
 ## Specifications  
   
 **Style Sheet (Google Sheet)**  
-https://docs.google.com/spreadsheets/d/1pHXhbTsaoSJxf22hp25hVy2jNzzvrn8v6vXoe92Zn4w/edit?usp=sharing  
-_(ARGB Color value info - https://coderwall.com/p/dedqca/argb-colors-in-android)_  
-
-**Animation Spec (Google Sheet)**  
-https://docs.google.com/spreadsheets/d/1sr65d_6E5RFlWl1FxhP9RSiY4Cdp25YHMdjbPilnUag/edit?usp=sharing  
-  
-**Scaling Redlines (As of 00/00)**  
-https://www.dropbox.com/s/kerp5bi0zyfe2pw/Tracker_specs.pdf?dl=0  
-  
+https://docs.google.com/spreadsheets/d/1WfFTaib-j_PaRE21EcIvsz3p1xo4_Xqm8rbsKQqssIg/edit?usp=sharing(ARGB Color value info - https://coderwall.com/p/dedqca/argb-colors-in-android)_  
+    
 **Cut Graphics - Android**  
-(add dropbox link here)  
+https://www.dropbox.com/sh/jt1044h8j2y270u/AABG_EJkET6uTy_W4bgeFFBea?dl=0
   
 **Cut Graphics - iOS**  
-(add dropbox link here)  
+https://www.dropbox.com/sh/65e8qcp0gfkeay6/AAAs5aTwcXu9c78EroM9E5N1a?dl=0
   
 ## Design  
   
 **Design Master File**  
-https://sketch.cloud/s/0ApPe  
+iOS
+https://sketch.cloud/s/3nLkd
+
+Android
+https://sketch.cloud/s/xKD05
   
 ***
   
 _Feb 12_  
-**All Views Prototype**  
-(add prototype link here)  
-  
-_Feb 1_  
-**Design Direction**  
-(add prototype link here)  
+
+Android Onboarding
+https://invis.io/WMFN917ECUK
+
+Android Wallet
+https://invis.io/YBFRJL9RCDZ
+
+iOS Wallet
+https://invis.io/VUFS9GBR9E3
   
 ## UX  
   
 **UX Master File (Wires, App Map, User Flows)**  
-(add sketch file link here)  
+TK
   
 ***
   
-_Feb 1_  
 **Wireframe Prototype**  
-(add prototype link here)  
+https://www.dropbox.com/s/6y6slvz5z8edlr6/Blockcerts_Current%20User%20Onboarding.pdf?dl=0
