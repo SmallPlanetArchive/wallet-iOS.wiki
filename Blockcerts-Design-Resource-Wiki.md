@@ -20,7 +20,7 @@ https://sketch.cloud/s/3nLkd
 Android
 https://sketch.cloud/s/xKD05
   
-***Prototypes***
+**Prototypes**
 
 Android Onboarding
 https://invis.io/WMFN917ECUK
