@@ -20,9 +20,7 @@ https://sketch.cloud/s/3nLkd
 Android
 https://sketch.cloud/s/xKD05
   
-***
-  
-_Feb 12_  
+***Prototypes***
 
 Android Onboarding
 https://invis.io/WMFN917ECUK
@@ -33,12 +31,3 @@ https://invis.io/YBFRJL9RCDZ
 iOS Wallet
 https://invis.io/VUFS9GBR9E3
   
-## UX  
-  
-**UX Master File (Wires, App Map, User Flows)**  
-TK
-  
-***
-  
-**Wireframe Prototype**  
-https://www.dropbox.com/s/6y6slvz5z8edlr6/Blockcerts_Current%20User%20Onboarding.pdf?dl=0
