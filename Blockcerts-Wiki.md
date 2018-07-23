@@ -42,7 +42,7 @@ _July 23_
 * Biometric Security
 (https://www.dropbox.com/s/vw3broral9617wt/Blockcerts_Biometrics_180723.pdf?dl=0)
 
-* WCAG Compliant Design Option
+* WCAG Compliant Design Exploration
 (https://www.dropbox.com/s/4k95ab20gelh4y3/Blockcerts_Design_WCAG%20Compliance.pdf?dl=0)
 
 ## Accessibility Report
