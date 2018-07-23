@@ -14,35 +14,35 @@ https://www.dropbox.com/sh/65e8qcp0gfkeay6/AAAs5aTwcXu9c78EroM9E5N1a?dl=0
 ## Design  
   
 **Design Master File**  
-iOS
+* iOS
 https://sketch.cloud/s/3nLkd
-Android
+* Android
 https://sketch.cloud/s/xKD05
   
 **Prototypes**
 
-**Android Onboarding**
+* Android Onboarding
 https://invis.io/WMFN917ECUK
 
-Android Wallet
+* Android Wallet
 https://invis.io/YBFRJL9RCDZ
 
-iOS Wallet
+* iOS Wallet
 https://invis.io/VUFS9GBR9E3
 
 ## UX Wireframes
 
 _July 23_
-Fix Double Tap Issue on iOS
+* Fix Double Tap Issue on iOS
 (https://www.dropbox.com/s/zhdhh9fxxn4yy6u/Blockcerts_Adding%20an%20Issuer_180723.pdf?dl=0)
 
-Adding Issuer after App Updates
+* Adding Issuer after App Updates
 (https://www.dropbox.com/s/z0puz1plwphptms/Blockcerts_Prompt%20App%20Update_180723.pdf?dl=0)
 
-Biometric Security
+* Biometric Security
 (https://www.dropbox.com/s/vw3broral9617wt/Blockcerts_Biometrics_180723.pdf?dl=0)
 
-WCAG Compliant Design Option
+* WCAG Compliant Design Option
 (https://www.dropbox.com/s/4k95ab20gelh4y3/Blockcerts_Design_WCAG%20Compliance.pdf?dl=0)
 
 ## Accessibility Report
