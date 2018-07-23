@@ -30,8 +30,8 @@ https://invis.io/YBFRJL9RCDZ
 * iOS Wallet
 https://invis.io/VUFS9GBR9E3
 
-## UX Wireframes
-
+## UX
+** Wireframes **
 _July 23_
 * Fix Double Tap Issue on iOS
 (https://www.dropbox.com/s/zhdhh9fxxn4yy6u/Blockcerts_Adding%20an%20Issuer_180723.pdf?dl=0)
