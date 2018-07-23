@@ -45,6 +45,9 @@ _July 23_
 * WCAG Compliant Design Exploration
 (https://www.dropbox.com/s/4k95ab20gelh4y3/Blockcerts_Design_WCAG%20Compliance.pdf?dl=0)
 
-## Accessibility Report
+## Resources
+**Design Master File**  
 https://docs.google.com/spreadsheets/u/2/d/1WIqx8NcqdDOMg0nVUhtFr-JuCqZEmetTDmfhyQnT8LA/edit?usp=sharing_eip&ts=5b4e2b94
   
+**Copy**  
+https://docs.google.com/document/d/10wCxAytWrCGkgVO7I6UCz6PYHQOul_qR-m1KXUewFAw/edit
