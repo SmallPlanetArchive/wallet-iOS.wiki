@@ -31,7 +31,7 @@ https://invis.io/YBFRJL9RCDZ
 https://invis.io/VUFS9GBR9E3
 
 ## UX
-** Wireframes **
+**Wireframes**
 _July 23_
 * Fix Double Tap Issue on iOS
 (https://www.dropbox.com/s/zhdhh9fxxn4yy6u/Blockcerts_Adding%20an%20Issuer_180723.pdf?dl=0)
