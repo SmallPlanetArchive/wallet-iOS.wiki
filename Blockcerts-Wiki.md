@@ -41,11 +41,10 @@ _July 23_
 
 _July 24_
 
-* Biometric Security
-* iOS
+* Biometric Security iOS
 (https://www.dropbox.com/s/bydo1nj4i7pgank/iOS_Blockcerts_Biometric%20Security_180724.pdf?dl=0)
 
-* Android
+* Biometric Security Android
 (https://www.dropbox.com/s/qjs2kgxf7myfhob/Android_Blockcerts_Biometric%20Security_180724.pdf?dl=0)
 
 * WCAG Compliant Design Exploration
