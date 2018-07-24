@@ -39,12 +39,15 @@ _July 23_
 * Adding Issuer after App Updates
 (https://www.dropbox.com/s/z0puz1plwphptms/Blockcerts_Prompt%20App%20Update_180723.pdf?dl=0)
 
+_July 24_
+
 * Biometric Security
-_iOS_
+* iOS
 (https://www.dropbox.com/s/bydo1nj4i7pgank/iOS_Blockcerts_Biometric%20Security_180724.pdf?dl=0)
 
-_Android_
+* Android
 (https://www.dropbox.com/s/qjs2kgxf7myfhob/Android_Blockcerts_Biometric%20Security_180724.pdf?dl=0)
+
 * WCAG Compliant Design Exploration
 (https://www.dropbox.com/s/4k95ab20gelh4y3/Blockcerts_Design_WCAG%20Compliance.pdf?dl=0)
 
