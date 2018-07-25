@@ -66,3 +66,6 @@ https://docs.google.com/spreadsheets/u/2/d/1WIqx8NcqdDOMg0nVUhtFr-JuCqZEmetTDmfh
   
 **Copy**  
 https://docs.google.com/document/d/10wCxAytWrCGkgVO7I6UCz6PYHQOul_qR-m1KXUewFAw/edit
+
+**Blockcerts Universal Verifier - Web**
+https://www.dropbox.com/s/wpqabe7qlv8xjtj/Verifier.mov?dl=0
