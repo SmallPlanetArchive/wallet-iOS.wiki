@@ -38,6 +38,7 @@ _July 25_
 
 * Verification Flow
 (https://www.dropbox.com/s/xjvuj2kzg3v66yy/Verification%20Flow.png?dl=0)
+
 _July 24_
 
 * Biometric Security iOS
