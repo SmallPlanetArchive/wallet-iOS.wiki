@@ -9,7 +9,6 @@ https://docs.google.com/spreadsheets/d/1WfFTaib-j_PaRE21EcIvsz3p1xo4_Xqm8rbsKQqs
 * Android 
 https://www.dropbox.com/sh/jt1044h8j2y270u/AABG_EJkET6uTy_W4bgeFFBea?dl=0
   
-**Cut Graphics**
 * iOS 
 https://www.dropbox.com/sh/65e8qcp0gfkeay6/AAAs5aTwcXu9c78EroM9E5N1a?dl=0
   
