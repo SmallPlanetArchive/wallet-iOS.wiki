@@ -58,7 +58,7 @@ _July 23_
 
 
 ## Resources
-**Design Master File**  
+**Accesibility Report**  
 https://docs.google.com/spreadsheets/u/2/d/1WIqx8NcqdDOMg0nVUhtFr-JuCqZEmetTDmfhyQnT8LA/edit?usp=sharing_eip&ts=5b4e2b94
   
 **Copy**  
