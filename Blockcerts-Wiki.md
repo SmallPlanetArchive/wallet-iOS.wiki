@@ -32,14 +32,14 @@ https://invis.io/VUFS9GBR9E3
 ## UX
 **Wireframes**
 
-_July 25_
 * QR Code Flow for Desktop
 (https://www.dropbox.com/s/jh03ki9s7n4wyay/Desktop_QR%20Code%20Add%20Issuer%20Flow_180725.pdf?dl=0)
 
-* Verification Flow
-(https://www.dropbox.com/s/xjvuj2kzg3v66yy/Verification%20Flow.png?dl=0)
+* Fix Double Tap Issue on iOS
+(https://www.dropbox.com/s/zhdhh9fxxn4yy6u/Blockcerts_Adding%20an%20Issuer_180723.pdf?dl=0)
 
-_July 24_
+* Adding Issuer after App Updates
+(https://www.dropbox.com/s/25o9jx9152hp2c7/iOS_Blockcerts_Prompt%20App%20Update_180725.pdf?dl=0)
 
 * Biometric Security iOS
 (https://www.dropbox.com/s/bydo1nj4i7pgank/iOS_Blockcerts_Biometric%20Security_180724.pdf?dl=0)
@@ -50,13 +50,8 @@ _July 24_
 * WCAG Compliant Design Exploration
 (https://www.dropbox.com/s/4k95ab20gelh4y3/Blockcerts_Design_WCAG%20Compliance.pdf?dl=0)
 
-
-_July 23_
-* Fix Double Tap Issue on iOS
-(https://www.dropbox.com/s/zhdhh9fxxn4yy6u/Blockcerts_Adding%20an%20Issuer_180723.pdf?dl=0)
-
-* Adding Issuer after App Updates
-(https://www.dropbox.com/s/z0puz1plwphptms/Blockcerts_Prompt%20App%20Update_180723.pdf?dl=0)
+* Verification Flow
+(https://www.dropbox.com/s/xjvuj2kzg3v66yy/Verification%20Flow.png?dl=0)
 
 
 
