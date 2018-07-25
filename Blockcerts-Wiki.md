@@ -1,9 +1,8 @@
 # Design
 
 ## Specifications  
-  
-**Style Sheet (Google Sheet)**  
-https://docs.google.com/spreadsheets/d/1WfFTaib-j_PaRE21EcIvsz3p1xo4_Xqm8rbsKQqssIg/edit?usp=sharing(ARGB Color value info - https://coderwall.com/p/dedqca/argb-colors-in-android)_  
+* Style Sheet https://docs.google.com/spreadsheets/d/1WfFTaib-j_PaRE21EcIvsz3p1xo4_Xqm8rbsKQqssIg/edit?usp=sharing(ARGB
+* Color value info - https://coderwall.com/p/dedqca/argb-colors-in-android)_  
     
 **Cut Graphics** 
 * Android 
