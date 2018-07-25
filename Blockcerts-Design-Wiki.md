@@ -33,9 +33,11 @@ https://invis.io/VUFS9GBR9E3
 **Wireframes**
 
 _July 25_
-* QR Code flow for Desktop
+* QR Code Flow for Desktop
 (https://www.dropbox.com/s/jh03ki9s7n4wyay/Desktop_QR%20Code%20Add%20Issuer%20Flow_180725.pdf?dl=0)
 
+* Verification Flow
+(https://www.dropbox.com/s/xjvuj2kzg3v66yy/Verification%20Flow.png?dl=0)
 _July 24_
 
 * Biometric Security iOS
