@@ -32,7 +32,7 @@ https://invis.io/VUFS9GBR9E3
 ## UX
 **Wireframes**
 
-* QR Code Flow for Desktop
+* Add an Issuer from QR Code Flow for Desktop
 (https://www.dropbox.com/s/tuelofvnamrzpol/01_Desktop_Add%20Issuer%20Flow_180726.pdf?dl=0)
 
 * Fix Double Tap Issue on iOS
