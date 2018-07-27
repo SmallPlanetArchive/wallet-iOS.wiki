@@ -47,6 +47,8 @@ https://invis.io/VUFS9GBR9E3
 * WCAG Compliant Design Exploration
 (https://www.dropbox.com/s/4k95ab20gelh4y3/Blockcerts_Design_WCAG%20Compliance.pdf?dl=0)
 
+* Verification Animation?
+(https://www.dropbox.com/s/hurrtp9barpu0zl/05_Verification%20Process.pdf?dl=0)
 
 ## Resources
 **Accesibility Report**  
