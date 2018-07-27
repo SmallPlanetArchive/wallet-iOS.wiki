@@ -33,19 +33,19 @@ https://invis.io/VUFS9GBR9E3
 **Wireframes**
 
 * Add an Issuer from QR Code Flow for Desktop
-(https://www.dropbox.com/s/tuelofvnamrzpol/01_Desktop_Add%20Issuer%20Flow_180726.pdf?dl=0)
+(https://www.dropbox.com/s/tuelofvnamrzpol/01_Desktop_Add%20Issuer%20Flow_180730.pdf?dl=0)
 
 * Fix Double Tap Issue on iOS
-(https://www.dropbox.com/s/m27udumrt4u5zxz/02_Mobile_Add%20Issuer%20Flow_180726.pdf?dl=0)
+(https://www.dropbox.com/s/m27udumrt4u5zxz/02_Mobile_Add%20Issuer%20Flow_180730.pdf?dl=0)
 
 * Adding Issuer after App Updates
-(https://www.dropbox.com/s/xlztpen5jcqteg2/03_Prompt%20App%20Update_180726.pdf?dl=0)
+(https://www.dropbox.com/s/xlztpen5jcqteg2/03_Prompt%20App%20Update_180730.pdf?dl=0)
 
 * Biometric Security iOS
-(https://www.dropbox.com/s/vfagi3kdfkzfcek/04_Biometric%20Security_180726.pdf?dl=0)
+(https://www.dropbox.com/s/vfagi3kdfkzfcek/04_Biometric%20Security_180730.pdf?dl=0)
 
 * WCAG Compliant Design Exploration
-(https://www.dropbox.com/s/4k95ab20gelh4y3/Blockcerts_Design_WCAG%20Compliance.pdf?dl=0)
+(https://www.dropbox.com/s/4k95ab20gelh4y3/WCAG_Design%20Compliance_180730.pdf?dl=0)
 
 * Verification Animation?
 (https://www.dropbox.com/s/hurrtp9barpu0zl/05_Verification%20Process.pdf?dl=0)
