@@ -42,7 +42,7 @@ https://invis.io/VUFS9GBR9E3
 (https://www.dropbox.com/s/xlztpen5jcqteg2/03_Prompt%20App%20Update_180726.pdf?dl=0)
 
 * Biometric Security iOS
-(https://www.dropbox.com/s/vfagi3kdfkzfcek/04_Biometric%20Seucrity_180726.pdf?dl=0)
+(https://www.dropbox.com/s/vfagi3kdfkzfcek/04_Biometric%20Security_180726.pdf?dl=0)
 
 * WCAG Compliant Design Exploration
 (https://www.dropbox.com/s/4k95ab20gelh4y3/Blockcerts_Design_WCAG%20Compliance.pdf?dl=0)
