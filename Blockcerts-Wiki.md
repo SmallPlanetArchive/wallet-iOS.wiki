@@ -41,14 +41,15 @@ https://invis.io/VUFS9GBR9E3
 * Adding Issuer after App Updates
 (https://www.dropbox.com/s/xlztpen5jcqteg2/03_Prompt%20App%20Update_180730.pdf?dl=0)
 
-* Biometric Security iOS
-(https://www.dropbox.com/s/vfagi3kdfkzfcek/04_Biometric%20Security_180730.pdf?dl=0)
-
-* WCAG Compliant Design Exploration
-(https://www.dropbox.com/s/4k95ab20gelh4y3/WCAG_Design%20Compliance_180730.pdf?dl=0)
-
 * Verification Animation?
-(https://www.dropbox.com/s/hurrtp9barpu0zl/05_Verification%20Process.pdf?dl=0)
+(https://www.dropbox.com/s/hurrtp9barpu0zl/04_Verification_180730.pdf?dl=0)
+
+* WCAG Design Compliance
+(https://www.dropbox.com/s/jx7q8vefhir0p73/07_WCAG_Compliance_Overall_180730.pdf?dl=0)
+
+* Biometric Security iOS
+(https://www.dropbox.com/s/vfagi3kdfkzfcek/08_Biometric%20Security_180730.pdf?dl=0)
+
 
 ## Resources
 **Accesibility Report**  
