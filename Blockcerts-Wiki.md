@@ -32,11 +32,11 @@ https://invis.io/VUFS9GBR9E3
 ## UX
 **Wireframes**
 
-* Add an Issuer from QR Code Flow for Desktop
-(https://www.dropbox.com/s/tuelofvnamrzpol/01_Desktop_Add%20Issuer%20Flow_180730.pdf?dl=0)
-
 * Fix Double Tap Issue on iOS
-(https://www.dropbox.com/s/m27udumrt4u5zxz/02_Mobile_Add%20Issuer%20Flow_180730.pdf?dl=0)
+(https://www.dropbox.com/s/m27udumrt4u5zxz/01_Mobile_Add%20Issuer%20Flow_180730.pdf?dl=0)
+
+* Add an Issuer from QR Code Flow for Desktop
+(https://www.dropbox.com/s/tuelofvnamrzpol/02_Desktop_Add%20Issuer%20Flow_180730.pdf?dl=0)
 
 * Adding Issuer after App Updates
 (https://www.dropbox.com/s/xlztpen5jcqteg2/03_Prompt%20App%20Update_180730.pdf?dl=0)
