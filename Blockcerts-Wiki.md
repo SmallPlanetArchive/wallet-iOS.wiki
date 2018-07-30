@@ -41,7 +41,7 @@ https://invis.io/VUFS9GBR9E3
 * Adding Issuer after App Updates
 (https://www.dropbox.com/s/xlztpen5jcqteg2/03_Prompt%20App%20Update_180730.pdf?dl=0)
 
-* Verification Animation?
+* Verification Update
 (https://www.dropbox.com/s/hurrtp9barpu0zl/04_Verification_180730.pdf?dl=0)
 
 * WCAG Design Compliance
