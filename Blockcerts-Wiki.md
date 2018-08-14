@@ -29,7 +29,7 @@ https://invis.io/YBFRJL9RCDZ
 * iOS Wallet
 https://invis.io/VUFS9GBR9E3
 
-### Verification Option 1
+**Verification Option 1**
 * Verification Success
 
 https://www.dropbox.com/s/kxttxxoheh4pqgs/Option01_verification_success.mov?dl=0
@@ -42,7 +42,7 @@ https://www.dropbox.com/s/ek143offw6h1v6a/Option01_verification_failed.mov?dl=0
 https://www.dropbox.com/s/7c9sc37m7mb9cxg/Long%20Verification_Auto%20Center.mov?dl=0
 
 
-### Verification Option 2
+**Verification Option 2**
 * Verification Success
 https://www.dropbox.com/s/oafnqmf08154ejt/Option02_verificaiton_success.mov?dl=0
 
