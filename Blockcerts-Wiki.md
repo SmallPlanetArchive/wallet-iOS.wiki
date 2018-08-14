@@ -33,19 +33,21 @@ https://invis.io/VUFS9GBR9E3
 
 **Prototypes**
 
-* Option 1 - Verification Success
+Option 1
+* Verification Success
 
 https://www.dropbox.com/s/kxttxxoheh4pqgs/Option01_verification_success.mov?dl=0
 
-Verification Failed
+* Verification Failed
 
 https://www.dropbox.com/s/ek143offw6h1v6a/Option01_verification_failed.mov?dl=0
 
 
-* Option 2 - Verification Success
+Option 2
+* Verification Success
 https://www.dropbox.com/s/oafnqmf08154ejt/Option02_verificaiton_success.mov?dl=0
 
-Option 2 - Verification Failed
+* Verification Failed
 https://www.dropbox.com/s/dhqjngs5d3w6413/Option02_verification_failed.mov?dl=0
 
 * Auto Center Long Verification Steps
