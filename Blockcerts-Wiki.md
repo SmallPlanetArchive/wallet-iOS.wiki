@@ -42,6 +42,9 @@ https://www.dropbox.com/s/kxttxxoheh4pqgs/Option01_verification_success.mov?dl=0
 
 https://www.dropbox.com/s/ek143offw6h1v6a/Option01_verification_failed.mov?dl=0
 
+* Auto Center Long Verification Steps
+https://www.dropbox.com/s/7c9sc37m7mb9cxg/Long%20Verification_Auto%20Center.mov?dl=0
+
 
 Option 2
 * Verification Success
@@ -49,9 +52,6 @@ https://www.dropbox.com/s/oafnqmf08154ejt/Option02_verificaiton_success.mov?dl=0
 
 * Verification Failed
 https://www.dropbox.com/s/dhqjngs5d3w6413/Option02_verification_failed.mov?dl=0
-
-* Auto Center Long Verification Steps
-https://www.dropbox.com/s/7c9sc37m7mb9cxg/Long%20Verification_Auto%20Center.mov?dl=0
 
 
 **Wireframes**
