@@ -30,13 +30,9 @@ https://invis.io/YBFRJL9RCDZ
 https://invis.io/VUFS9GBR9E3
 
 **Verification**
-* Verification Success
+* Verification Success https://www.dropbox.com/s/kxttxxoheh4pqgs/Option01_verification_success.mov?dl=0
 
-https://www.dropbox.com/s/kxttxxoheh4pqgs/Option01_verification_success.mov?dl=0
-
-* Verification Failed
-
-https://www.dropbox.com/s/ek143offw6h1v6a/Option01_verification_failed.mov?dl=0
+* Verification Failed https://www.dropbox.com/s/ek143offw6h1v6a/Option01_verification_failed.mov?dl=0
 
 * Auto Center Long Verification Steps
 https://www.dropbox.com/s/7c9sc37m7mb9cxg/Long%20Verification_Auto%20Center.mov?dl=0
