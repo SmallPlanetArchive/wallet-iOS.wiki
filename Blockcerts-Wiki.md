@@ -14,10 +14,14 @@ https://www.dropbox.com/sh/65e8qcp0gfkeay6/AAAs5aTwcXu9c78EroM9E5N1a?dl=0
   
 **Design Master File**  
 * iOS
-https://sketch.cloud/s/3nLkd
+https://sketch.cloud/s/MMp57
 * Android
 https://sketch.cloud/s/xKD05
   
+**Copy Doc**
+
+*https://docs.google.com/spreadsheets/d/1PhB3jIpPjPdySe1pnFyeY_NdMLWahyLw8qTWyWr4IlY/edit?usp=sharing
+ 
 **Prototypes**
 
 * Android Onboarding
