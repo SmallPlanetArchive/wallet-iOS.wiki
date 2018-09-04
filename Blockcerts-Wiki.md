@@ -42,11 +42,7 @@ https://invis.io/VUFS9GBR9E3
 https://www.dropbox.com/s/7c9sc37m7mb9cxg/Long%20Verification_Auto%20Center.mov?dl=0
 
 **Crednetial View**
-* iOS
-https://sketch.cloud/s/3nLkd/all/wallet/credential
-* Android
-https://sketch.cloud/s/xQydV/all/wallet/05_credential
-## UX
+https://www.dropbox.com/s/mt0ciw7hsc9xhtl/New%20Issuer%20and%20Credential%20View.png?dl=0
 
 **Wireframes**
 
