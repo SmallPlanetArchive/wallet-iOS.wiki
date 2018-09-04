@@ -21,8 +21,10 @@ https://sketch.cloud/s/MMp57
 * Android
 https://sketch.cloud/s/xKD05
  
-**Prototypes**
+**Crednetial View**
+https://www.dropbox.com/s/mt0ciw7hsc9xhtl/New%20Issuer%20and%20Credential%20View.png?dl=0
 
+**Prototypes**  
 * Android Onboarding
 https://invis.io/WMFN917ECUK
 
@@ -32,16 +34,12 @@ https://invis.io/YBFRJL9RCDZ
 * iOS Wallet
 https://invis.io/VUFS9GBR9E3
 
-**Verification**
 * Verification Success https://www.dropbox.com/s/kxttxxoheh4pqgs/Option01_verification_success.mov?dl=0
 
 * Verification Failed https://www.dropbox.com/s/ek143offw6h1v6a/Option01_verification_failed.mov?dl=0
 
 * Auto Center Long Verification Steps
 https://www.dropbox.com/s/7c9sc37m7mb9cxg/Long%20Verification_Auto%20Center.mov?dl=0
-
-**Crednetial View**
-https://www.dropbox.com/s/mt0ciw7hsc9xhtl/New%20Issuer%20and%20Credential%20View.png?dl=0
 
 **Wireframes**
 
