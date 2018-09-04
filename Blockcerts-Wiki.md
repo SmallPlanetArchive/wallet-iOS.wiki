@@ -2,7 +2,9 @@
 **Style Sheet**
 * Google Doc (https://docs.google.com/spreadsheets/d/1WfFTaib-j_PaRE21EcIvsz3p1xo4_Xqm8rbsKQqssIg/edit?usp=sharing)
 * ARBG Color value info - (https://coderwall.com/p/dedqca/argb-colors-in-android)_)
-    
+*Copy Doc
+https://docs.google.com/spreadsheets/d/1PhB3jIpPjPdySe1pnFyeY_NdMLWahyLw8qTWyWr4IlY/edit?usp=sharing
+
 **Cut Graphics** 
 * Android 
 https://www.dropbox.com/sh/jt1044h8j2y270u/AABG_EJkET6uTy_W4bgeFFBea?dl=0
@@ -17,10 +19,6 @@ https://www.dropbox.com/sh/65e8qcp0gfkeay6/AAAs5aTwcXu9c78EroM9E5N1a?dl=0
 https://sketch.cloud/s/MMp57
 * Android
 https://sketch.cloud/s/xKD05
-  
-**Copy Doc**
-
-*https://docs.google.com/spreadsheets/d/1PhB3jIpPjPdySe1pnFyeY_NdMLWahyLw8qTWyWr4IlY/edit?usp=sharing
  
 **Prototypes**
 
