@@ -1,5 +1,5 @@
 ## Specifications  
-** Copy Doc **
+**Copy Doc**
 https://docs.google.com/spreadsheets/d/1PhB3jIpPjPdySe1pnFyeY_NdMLWahyLw8qTWyWr4IlY/edit?usp=sharing
 
 **Style Sheet**
