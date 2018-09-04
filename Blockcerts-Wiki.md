@@ -1,9 +1,10 @@
 ## Specifications  
+** Copy Doc **
+https://docs.google.com/spreadsheets/d/1PhB3jIpPjPdySe1pnFyeY_NdMLWahyLw8qTWyWr4IlY/edit?usp=sharing
+
 **Style Sheet**
 * Google Doc (https://docs.google.com/spreadsheets/d/1WfFTaib-j_PaRE21EcIvsz3p1xo4_Xqm8rbsKQqssIg/edit?usp=sharing)
 * ARBG Color value info - (https://coderwall.com/p/dedqca/argb-colors-in-android)_)
-*Copy Doc
-https://docs.google.com/spreadsheets/d/1PhB3jIpPjPdySe1pnFyeY_NdMLWahyLw8qTWyWr4IlY/edit?usp=sharing
 
 **Cut Graphics** 
 * Android 
