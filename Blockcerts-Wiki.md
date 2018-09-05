@@ -19,7 +19,7 @@ https://www.dropbox.com/sh/65e8qcp0gfkeay6/AAAs5aTwcXu9c78EroM9E5N1a?dl=0
 * iOS
 https://sketch.cloud/s/MMp57
 * Android
-https://sketch.cloud/s/xKD05
+https://sketch.cloud/s/2eDQy
  
 **Crednetial View**
 https://www.dropbox.com/s/mt0ciw7hsc9xhtl/New%20Issuer%20and%20Credential%20View.png?dl=0
