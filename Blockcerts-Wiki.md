@@ -1,6 +1,6 @@
 ## Specifications  
 **Copy Doc**
-https://docs.google.com/spreadsheets/d/1PhB3jIpPjPdySe1pnFyeY_NdMLWahyLw8qTWyWr4IlY/edit?usp=sharing
+https://docs.google.com/spreadsheets/d/1TIwJzHrsCPv2LlHOlZHU373xbzEydomaV_CTH3TI2As/edit#gid=0
 
 **Style Sheet**
 * Google Doc (https://docs.google.com/spreadsheets/d/1WfFTaib-j_PaRE21EcIvsz3p1xo4_Xqm8rbsKQqssIg/edit?usp=sharing)
